@@ -1,0 +1,14 @@
+name: RevivalPlugin
+version: 1.0.0
+main: ru.one.revival.RevivalPlugin
+api-version: 1.21
+description: Плагин для системы воскрешения игроков в командах
+author: One
+depend: [ColorNickPlugin]
+commands:
+  revival:
+    description: Команды для управления воскрешением
+    usage: /revival <subcommand>
+permissions:
+  revival.admin:
+    default: op
